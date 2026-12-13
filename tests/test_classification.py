@@ -41,6 +41,32 @@ def test_rejects_blank_text(client: TestClient, text: str) -> None:
 
     assert response.status_code == 422
 
+def test_rejects_malformed_json(client: TestClient) -> None:
+    response = client.post(
+        "/classify",
+        content="{",
+        headers={"Content-Type": "application/json"},
+    )
+
+    assert response.status_code == 422
+    assert response.json()["detail"][0]["type"] == "json_invalid"
+
+
+def test_rejects_text_over_the_limit(client: TestClient) -> None:
+    response = client.post("/classify", json={"text": "x" * 2_001})
+
+    assert response.status_code == 422
+    error = response.json()["detail"][0]
+    assert error["loc"] == ["body", "text"]
+    assert error["type"] == "string_too_long"
+
+
+def test_accepts_text_at_the_limit(client: TestClient) -> None:
+    response = client.post("/classify", json={"text": "x" * 2_000})
+
+    assert response.status_code == 200
+
+
 def test_uses_injected_provider(client: TestClient) -> None:
     class StubProvider:
         def classify(self, text: str) -> ClassificationResponse:

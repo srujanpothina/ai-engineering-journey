@@ -21,3 +21,26 @@ The initial service demonstrates:
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e ".[dev]"
+```
+
+## Run locally
+
+```bash
+python -m uvicorn ai_service.main:app --reload
+```
+
+## Quality checks
+
+```bash
+python -m pytest -q
+python -m ruff check .
+python -m mypy
+```
+
+## Classifier design
+
+The `/classify` endpoint validates incoming text and delegates classification
+to a `ClassificationProvider`. The rule-based provider gives us a repeatable
+baseline. A model-backed provider can use the same interface and response
+schema, and a stub provider lets API tests run without a model or network.
+The rule provider's fixed confidence scores are heuristic values.
