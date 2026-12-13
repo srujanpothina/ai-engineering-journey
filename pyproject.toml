@@ -15,13 +15,18 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "httpx",
+    "httpx2",
+    "mypy",
     "pytest",
     "ruff",
 ]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.mypy]
+files = ["src", "tests"]
+strict = true
 
 [tool.ruff]
 line-length = 100
