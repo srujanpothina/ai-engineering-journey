@@ -44,3 +44,8 @@ to a `ClassificationProvider`. The rule-based provider gives us a repeatable
 baseline. A model-backed provider can use the same interface and response
 schema, and a stub provider lets API tests run without a model or network.
 The rule provider's fixed confidence scores are heuristic values.
+
+## Week 2 classifier experiment
+
+Compare the rules with a learned classifier on the same synthetic support
+tickets. See the [results and rerun instructions](experiments/README.md).
