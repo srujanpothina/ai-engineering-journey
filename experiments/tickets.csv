@@ -1,0 +1,65 @@
+split,scenario,category,text
+train,database_connectivity,incident,Production database is unavailable after the release
+train,database_connectivity,incident,All workers lost their database connections after rollout
+train,checkout,incident,Checkout returns an error for every payment
+train,checkout,incident,Customers cannot complete their orders
+train,batch_stall,incident,The nightly batch failed before publishing reports
+train,batch_stall,incident,The nightly batch is stuck and reports never arrived
+train,api_latency,incident,API latency jumped and requests are timing out
+train,api_latency,incident,Requests take thirty seconds and clients time out
+train,queue_backlog,incident,The message queue stopped processing orders
+train,queue_backlog,incident,Queue backlog is rising because consumers stopped
+train,dashboard_grant,access_request,Please grant me access to the dashboard
+train,dashboard_grant,access_request,Add my account to the dashboard viewer group
+train,sandbox_entitlement,access_request,I need permission to use the sandbox
+train,sandbox_entitlement,access_request,Enable the sandbox for my account
+train,repository_membership,access_request,Please give me read access to the code repository
+train,repository_membership,access_request,Add our team to the repository readers group
+train,billing_grant,access_request,Could you assign me the billing viewer role?
+train,billing_grant,access_request,Please grant read-only privileges for billing
+train,secret_store_grant,access_request,Grant my service account permission to read the test secrets
+train,secret_store_grant,access_request,Add our service account to the test vault readers
+train,retry_explanation,question,How does the retry policy work?
+train,retry_explanation,question,Explain how many times the worker retries a request
+train,log_location,question,Where do I find the service logs?
+train,log_location,question,Tell me where the service logs are stored
+train,quota_explanation,question,What is the default rate limit?
+train,quota_explanation,question,Explain what request quota applies by default
+train,retention_explanation,question,How long are backups retained?
+train,retention_explanation,question,Tell me how long the backup service keeps snapshots
+train,client_configuration,question,Which settings does the client require?
+train,client_configuration,question,Explain how to configure the client timeout
+train,release_notice,other,The deployment completed successfully
+train,release_notice,other,The release is live and verification is complete
+train,meeting_notice,other,The team sync moved to Thursday
+train,meeting_notice,other,Sharing the updated meeting schedule
+train,documentation_update,other,Updated the documentation with the new examples
+train,documentation_update,other,The revised setup guide is now published
+train,planning_note,other,The proposed work is on next week's agenda
+train,planning_note,other,Added the cleanup work to the project plan
+train,acknowledgment,other,Thanks for closing the ticket
+train,acknowledgment,other,Thanks for the quick update
+test,uploads,incident,File uploads freeze halfway through for every customer
+test,search,incident,Search is unavailable across all regions
+test,sign_in,incident,Customers are seeing a blank screen when they sign in
+test,metrics,incident,No new monitoring metrics have arrived since noon
+test,mixed_outage_access,incident,I need access because the service is down
+test,notifications,incident,Confirmation emails failed to send for all new users
+test,analytics_grant,access_request,Please let me view the analytics workspace
+test,cluster_grant,access_request,Can you grant me permissions on the staging cluster?
+test,report_group,access_request,Add me to the group that can download audit reports
+test,review_queue,access_request,Enable my account for the review queue
+test,elevated_scope,access_request,Assign my account the editor role
+test,storage_grant,access_request,I need read access to the archive bucket
+test,error_explanation,question,What does the upstream timeout error mean?
+test,region_explanation,question,Which region hosts the reporting data?
+test,schedule_explanation,question,Tell me when the daily export starts
+test,auth_explanation,question,How do delegated credentials work?
+test,maintenance_explanation,question,Explain what happens during scheduled maintenance
+test,access_explanation,question,Where can I read about the access approval process?
+test,resolved_update,other,The outage was resolved yesterday and no action is needed
+test,training_announcement,other,Sharing the slides from today's training
+test,maintenance_announcement,other,Scheduled maintenance starts at midnight
+test,ownership_notice,other,The platform team now owns the integration
+test,test_status,other,Sharing the results of the successful smoke test
+test,editorial_suggestion,other,Suggestion to rename the reports tab
